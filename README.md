@@ -1,1 +1,2 @@
-easy method to construct your synonim trees
+# Finonym
+easy method to construct your synonym trees
